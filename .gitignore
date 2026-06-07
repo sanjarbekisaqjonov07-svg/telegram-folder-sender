@@ -1,0 +1,7 @@
+config.json
+sent_state.json
+dist/
+windows/config.json
+windows/config.local.json
+*.pyc
+__pycache__/

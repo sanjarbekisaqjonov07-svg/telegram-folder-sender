@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Telegram Folder Sender
+Comment=Send new files from Telegram Desktop downloads to the configured Telegram bot
+Exec=/home/sanjar/skript/start_telegram_folder_sender.sh
+Terminal=false
+X-GNOME-Autostart-enabled=true
